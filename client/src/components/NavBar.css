@@ -1,0 +1,123 @@
+/* Enhanced Navbar Styling - Modern Elegant Look */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: linear-gradient(135deg, #051b28, #44a1dc); /* Gradient blue */
+  color: #da2b2b;
+  box-shadow: 0 6px 15px rgba(6, 82, 123, 0.4);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-radius: 0 0 15px 15px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Logo with subtle text shadow */
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #f0c14b; /* Golden accent */
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+  cursor: default;
+}
+
+/* Nav links container */
+.nav-links {
+  display: flex;
+  align-items: center;
+}
+
+/* Nav links styling */
+.nav-links a {
+  position: relative;
+  margin-left: 25px;
+  text-decoration: none;
+  color: #e0e0e0;
+  font-weight: 600;
+  padding: 5px 0;
+  transition: color 0.3s ease;
+}
+
+/* Animated underline effect */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #f0c14b;
+  transition: width 0.3s ease;
+  border-radius: 2px;
+}
+
+.nav-links a:hover::after,
+.nav-links .active::after {
+  width: 100%;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+  color: #f0c14b;
+}
+
+/* Hamburger menu icon - hidden on desktop */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger div {
+  width: 25px;
+  height: 3px;
+  background-color: #f0c14b;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px 20px;
+  }
+
+  .nav-links {
+    width: 100%;
+    flex-direction: column;
+    margin-top: 10px;
+    display: none; /* Hidden by default, toggle with JS */
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    margin: 10px 0;
+    font-size: 1.1rem;
+  }
+
+  /* Show hamburger */
+  .hamburger {
+    display: flex;
+  }
+}
+/* Logo container */
+.logo {
+  display: flex;
+  align-items: center;  /* vertically center icon + text */
+  gap: 8px;             /* spacing between icon and text */
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #f0c14b;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+  cursor: default;
+}
+

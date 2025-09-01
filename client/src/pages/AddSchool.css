@@ -1,0 +1,117 @@
+.form-page {
+  max-width: 900px;
+  margin: 10px auto;
+  padding: 40px 35px;
+  border-radius: 15px;
+  background-color: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+
+.form-page:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.form-page h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 500;
+  margin-top: 0;       /* 🔹 remove top gap */
+  margin-bottom: 20px; /* smaller spacing below */
+  color: #333333;
+}
+ 
+
+
+
+/* Two-column layout */
+.school-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px 40px;
+}
+
+/* Column styles */
+.form-column {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.form-full {
+  grid-column: span 2;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Labels */
+.school-form label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+/* Inputs */
+.school-form input[type="text"],
+.school-form input[type="number"],
+.school-form input[type="email"],
+.school-form input[type="file"] {
+  padding: 12px 14px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: all 0.3s ease;
+}
+
+.school-form input:focus {
+  outline: none;
+  border-color: #0a7abf;
+  box-shadow: 0 0 8px rgba(10, 122, 191, 0.2);
+}
+
+/* Error messages */
+.school-form span {
+  color: #d93025;
+  font-size: 0.85rem;
+  margin-top: -8px;
+}
+
+/* Submit button */
+.school-form button {
+  padding: 14px;
+  background: linear-gradient(135deg, #064f7c, #0a5584);
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.school-form button:hover {
+  background: linear-gradient(135deg, #053e61, #086199);
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .school-form {
+    grid-template-columns: 1fr;
+  }
+
+  .form-full {
+    grid-column: span 1;
+  }
+}
+
+
+
+
+
+
+
